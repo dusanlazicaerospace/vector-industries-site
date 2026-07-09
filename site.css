@@ -1,0 +1,84 @@
+/* Shared styles for the Vector Industries site pages. */
+:root {
+  --surface-1: #fcfcfb;
+  --page: #f9f9f7;
+  --ink-1: #0b0b0b;
+  --ink-2: #52514e;
+  --ink-muted: #898781;
+  --border: rgba(11,11,11,0.10);
+  --accent: #2a78d6;
+  --accent-2: #1baf7a;
+  --globe-dot: rgba(11,11,11,0.55);
+  --globe-fill: rgba(11,11,11,0.03);
+  --globe-limb: rgba(11,11,11,0.14);
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --surface-1: #1a1a19;
+    --page: #0d0d0d;
+    --ink-1: #ffffff;
+    --ink-2: #c3c2b7;
+    --ink-muted: #898781;
+    --border: rgba(255,255,255,0.10);
+    --accent: #3987e5;
+    --accent-2: #1fbf87;
+    --globe-dot: rgba(255,255,255,0.50);
+    --globe-fill: rgba(255,255,255,0.03);
+    --globe-limb: rgba(255,255,255,0.16);
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  background: var(--page);
+  color: var(--ink-1);
+}
+header {
+  display: flex; align-items: center; gap: 22px;
+  padding: 14px 24px; border-bottom: 1px solid var(--border);
+  background: var(--surface-1);
+}
+header .brand {
+  font-size: 16px; margin: 0; font-weight: 650;
+  color: var(--ink-1); text-decoration: none;
+}
+header nav { display: flex; gap: 18px; }
+header nav a {
+  font-size: 14px; color: var(--ink-2); text-decoration: none;
+}
+header nav a:hover, header nav a.active { color: var(--ink-1); }
+header .spacer { flex: 1; }
+@media (max-width: 560px) {
+  header { gap: 14px; }
+  header nav { gap: 12px; }
+}
+a.btn {
+  font: inherit; font-size: 14px; font-weight: 600; text-decoration: none;
+  padding: 9px 16px; border-radius: 8px; display: inline-block;
+  background: var(--accent); color: #fff;
+}
+a.btn.ghost {
+  background: var(--surface-1); color: var(--ink-1);
+  border: 1px solid var(--border);
+}
+.page {
+  max-width: 1100px; margin: 0 auto; padding: 40px 24px 48px;
+}
+.page > h2 {
+  font-size: clamp(28px, 4vw, 38px); margin: 0 0 10px;
+  font-weight: 700; letter-spacing: -0.02em;
+}
+.page > .lede { color: var(--ink-2); font-size: 17px; line-height: 1.55; margin: 0 0 32px; max-width: 640px; }
+.cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+@media (max-width: 820px) { .cards { grid-template-columns: 1fr; } }
+.card {
+  background: var(--surface-1); border: 1px solid var(--border);
+  border-radius: 12px; padding: 18px 20px;
+}
+.card h3 { margin: 0 0 8px; font-size: 15px; font-weight: 650; }
+.card p { margin: 0; color: var(--ink-2); font-size: 14px; line-height: 1.5; }
+footer {
+  max-width: 1100px; margin: 0 auto; padding: 24px;
+  color: var(--ink-muted); font-size: 12px;
+}

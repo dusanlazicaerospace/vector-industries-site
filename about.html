@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About - Vector Industries</title>
+<link rel="stylesheet" href="site.css">
+<style>
+  .page p { color: var(--ink-2); font-size: 16px; line-height: 1.65; max-width: 640px; margin: 0 0 18px; }
+  .principles { margin-top: 32px; }
+</style>
+</head>
+<body>
+<header>
+  <a class="brand" href="index.html">Vector Industries</a>
+  <nav>
+    <a href="products.html">Products</a>
+    <a href="pricing.html">Pricing</a>
+    <a href="about.html" class="active">About</a>
+  </nav>
+  <div class="spacer"></div>
+  <a class="btn ghost" href="#">Login</a>
+</header>
+
+<div class="page">
+  <h2>About us</h2>
+  <p>Vector Industries started in Novi Sad with a simple frustration: vehicle
+     tracking meant handing your location history to someone else's cloud and
+     paying a subscription for the privilege, while the engine data your car
+     already broadcasts on its CAN bus went unused.</p>
+  <p>So we built the tracker we wanted to own. It installs without cutting a
+     single wire, reads the engine the way the manufacturer's own tools do,
+     and sends everything to a server you control. The software stack is
+     open source end to end.</p>
+  <p>Today the same system tracks single family cars and small fleets alike,
+     from a Raspberry Pi in a garage to managed servers we run for customers
+     who would rather not.</p>
+
+  <div class="principles cards">
+    <div class="card">
+      <h3>Your data stays yours</h3>
+      <p>Positions and telemetry go to your server. We never see them, and
+         there is no third-party cloud in the path.</p>
+    </div>
+    <div class="card">
+      <h3>Do no harm to the vehicle</h3>
+      <p>Contactless installation, no cut wires, no spliced harnesses, no
+         warranty arguments. Remove it and the car is exactly as it was.</p>
+    </div>
+    <div class="card">
+      <h3>Open by default</h3>
+      <p>Built on Traccar and open protocols. If we disappeared tomorrow,
+         everything you run keeps working.</p>
+    </div>
+  </div>
+</div>
+
+<footer>Vector Industries, Novi Sad. Self-hosted on Traccar.</footer>
+</body>
+</html>

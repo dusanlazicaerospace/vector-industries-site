@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pricing - Vector Industries</title>
+<link rel="stylesheet" href="site.css">
+<style>
+  .card { display: flex; flex-direction: column; }
+  .card .price { font-size: 30px; font-weight: 700; margin: 6px 0 2px; font-variant-numeric: tabular-nums; }
+  .card .per { color: var(--ink-muted); font-size: 13px; margin-bottom: 12px; }
+  .card ul { margin: 0 0 18px; padding-left: 18px; color: var(--ink-2); font-size: 14px; line-height: 1.7; flex: 1; }
+  .card .btn { text-align: center; }
+  .card.featured { border-color: var(--accent); }
+</style>
+</head>
+<body>
+<header>
+  <a class="brand" href="index.html">Vector Industries</a>
+  <nav>
+    <a href="products.html">Products</a>
+    <a href="pricing.html" class="active">Pricing</a>
+    <a href="about.html">About</a>
+  </nav>
+  <div class="spacer"></div>
+  <a class="btn ghost" href="#">Login</a>
+</header>
+
+<div class="page">
+  <h2>Pricing</h2>
+  <p class="lede">The software is open. Pay only for what you don't want to
+     run yourself.</p>
+  <div class="cards">
+    <div class="card">
+      <h3>Self-hosted</h3>
+      <div class="price">Free</div>
+      <div class="per">forever</div>
+      <ul>
+        <li>Full dashboard and telemetry stack</li>
+        <li>Runs on your own server or Raspberry Pi</li>
+        <li>Unlimited vehicles</li>
+        <li>Bring your own tracker hardware</li>
+        <li>Community support</li>
+      </ul>
+      <a class="btn ghost" href="#">Get started</a>
+    </div>
+    <div class="card featured">
+      <h3>Managed</h3>
+      <div class="price">&euro;6</div>
+      <div class="per">per vehicle / month</div>
+      <ul>
+        <li>Everything in Self-hosted</li>
+        <li>Hosted Traccar server, kept updated</li>
+        <li>Daily backups of position history</li>
+        <li>Alerts by email or push</li>
+        <li>Priority support</li>
+      </ul>
+      <a class="btn" href="#">Start tracking</a>
+    </div>
+    <div class="card">
+      <h3>Fleet</h3>
+      <div class="price">Custom</div>
+      <div class="per">10+ vehicles</div>
+      <ul>
+        <li>Everything in Managed</li>
+        <li>Hardware supplied and pre-configured</li>
+        <li>Installation support</li>
+        <li>API integration help</li>
+        <li>Dedicated contact</li>
+      </ul>
+      <a class="btn ghost" href="about.html">Contact us</a>
+    </div>
+  </div>
+</div>
+
+<footer>Self-hosted on Traccar. No third-party services required.</footer>
+</body>
+</html>

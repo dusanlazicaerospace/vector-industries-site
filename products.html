@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Products - Vector Industries</title>
+<link rel="stylesheet" href="site.css">
+<style>
+  .card .tag {
+    display: inline-block; font-size: 11px; font-weight: 600;
+    text-transform: uppercase; letter-spacing: 0.05em;
+    color: var(--accent); margin-bottom: 10px;
+  }
+  .card ul { margin: 12px 0 0; padding-left: 18px; color: var(--ink-2); font-size: 14px; line-height: 1.6; }
+</style>
+</head>
+<body>
+<header>
+  <a class="brand" href="index.html">Vector Industries</a>
+  <nav>
+    <a href="products.html" class="active">Products</a>
+    <a href="pricing.html">Pricing</a>
+    <a href="about.html">About</a>
+  </nav>
+  <div class="spacer"></div>
+  <a class="btn ghost" href="#">Login</a>
+</header>
+
+<div class="page">
+  <h2>Products</h2>
+  <p class="lede">One system, three parts: a contactless tracker in the vehicle,
+     a telemetry backend you control, and a live dashboard on top.</p>
+  <div class="cards">
+    <div class="card">
+      <span class="tag">Hardware</span>
+      <h3>Trace Unit</h3>
+      <p>GPS tracker with a contactless CAN bus reader. Clips over the
+         insulation of the CAN wires, no cutting, no splicing, no error
+         codes, and reads engine data straight from the bus.</p>
+      <ul>
+        <li>Position, speed and course</li>
+        <li>RPM, coolant, throttle, ignition</li>
+        <li>Fuel level, consumption and economy</li>
+        <li>Hidden or OBD-II installation</li>
+      </ul>
+    </div>
+    <div class="card">
+      <span class="tag">Backend</span>
+      <h3>Telemetry Server</h3>
+      <p>Built on the open-source Traccar platform. Every reading lands on
+         a server you own; nothing passes through anyone else's cloud.</p>
+      <ul>
+        <li>Self-hosted or managed</li>
+        <li>Full position and trip history</li>
+        <li>Geofences and event rules</li>
+        <li>Open REST API</li>
+      </ul>
+    </div>
+    <div class="card">
+      <span class="tag">Software</span>
+      <h3>Live Dashboard</h3>
+      <p>A fast, clean view of your fleet: live map, engine gauges and
+         fuel analytics in the browser, on any device.</p>
+      <ul>
+        <li>Real-time map with vehicle status</li>
+        <li>Speed and economy trends</li>
+        <li>Warning flags for out-of-range readings</li>
+        <li>Server-side login, credentials never stored in the browser</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<footer>Self-hosted on Traccar. No third-party services required.</footer>
+</body>
+</html>
